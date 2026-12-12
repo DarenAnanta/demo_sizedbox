@@ -1,16 +1,18 @@
-# demo_sizedbox
+# Flutter SizedBox & Spacer Practice
 
-A new Flutter project.
+A "now playing" music card used to practise fixed and flexible spacing.
 
-## Getting Started
+Part of my Mobile Programming practicum exercises.
 
-This project is a starting point for a Flutter application.
+## What it covers
 
-A few resources to get you started if this is your first Flutter project:
+- `SizedBox` for fixed gaps
+- `Spacer` to push widgets apart
+- Combining `Row` and `Column` in a card layout
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Run
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
